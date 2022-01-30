@@ -8,4 +8,5 @@ Infine, premendo conferma verrà modificata la domanda e aggiornata nel database
 * È stata selezionata una tipologia di domanda
 * Se la domanda non è aperta, le risposte/scelte devono essere almeno 2 e nessuna risposta/scelta può essere vuota.
 
-La stessa pagina offre un’ulteriore possibilità: la cancellazione della domanda. L’operazione è facilmente eseguibile premendo sul pulsante “Delete question”. La domanda verrà rimossa dal database e rimossa da tutti i questionari in cui era presente indipendentemente da tutte le operazioni precedenti fatte sulla stessa pagina
+La stessa pagina offre un’ulteriore possibilità: la cancellazione della domanda. L’operazione è facilmente eseguibile premendo sul pulsante “Delete question”. La domanda verrà rimossa dal database e rimossa da tutti i questionari in cui era presente indipendentemente da tutte le operazioni precedenti fatte sulla stessa pagina.
+All'avvenuta rimozione della domanda verrà caricata la homepage.
