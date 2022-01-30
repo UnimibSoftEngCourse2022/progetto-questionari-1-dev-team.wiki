@@ -25,9 +25,10 @@
 	dal loro stato di autenticazone:
     - Utente che non ha effettuato il log-in
         1.	Cerca i questonari;
-        2.	Cliccando sul tasto "Compile", presente all'interno di ogni
-            Card si apre 
-            ???????????????????????????????????????' khalil;
+        2.	Cliccando sul tasto "Compile", presente all'interno di ogni  Card, verrà aperto un modale. 
+All'interno di quest'ultimo, l'utente potrà specificare l'indirizzo email alla quale verrà inviata la notifica di avvenuta compilazione del questionario. Il modale mostra all'utente anche il suo codice univoco per ogni questionario che proverà a compilare e che gli permetterà, in futuri utilizzi del sito, di poterlo individuare per dargli la possibilità di modificare le risposte o cancellare la sua compilazione.
+Si offre, poi, un collegamento alla pagina di login nel caso in cui l'utente non registrato avesse un account con cui poter effettuare l'accesso attraverso "Sign in".
+Premendo il pulsante "Continue as guest" si passerà alla pagina di compilazione del questionario come ospite.
     - Utente che ha effettuato il log-in
         1.	Cerca i questionari;
         2.	Cliccando sul tasto "Compile", presente in ogni Card, si viene 
