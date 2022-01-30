@@ -7,14 +7,14 @@
 	di "Cards".
 -	Alla sommità della pagina sono presenti due text input con 
 	le seguenti funzionalità:
-		-	**"Find Survey by Name and Code"**
-			Si applica un filtro sulla visualizzazione dei
-			questionari andando a richiedere esclusivamente
-			quelli cui Nome o Codice contengono la sottosequenza
-			immessa dall'utente. Se l'input è lasciato vuoto si ritorna 
-			alla visualizzazione dei questionari di default;
-		-	**"Get back to compile your survey"**
-			??????????????????????????????????????????? khalil;
+    -	**"Find Survey by Name and Code"**
+        Si applica un filtro sulla visualizzazione dei
+        questionari andando a richiedere esclusivamente
+        quelli cui Nome o Codice contengono la sottosequenza
+        immessa dall'utente. Se l'input è lasciato vuoto si ritorna 
+        alla visualizzazione dei questionari di default;
+    -	**"Get back to compile your survey"**
+        ??????????????????????????????????????????? khalil;
 -	I risultati della ricerca vengono presentati in pagine con l'approccio 
 	Lazy Loading. Ogni pagina può contenere al massimo otto questionari. 
 	Premendo il link "Next Page", al di sotto degli input text, viene caricata 
@@ -23,21 +23,21 @@
 	"Previous Page" si può tornare indietro nella navigazione.
 -	La Home rende disponibili differenti opzioni agli utenti dipendentemente
 	dal loro stato di autenticazone:
-		- Utente che non ha effettuato il log-in
-			1.	Cerca i questonari;
-			2.	Cliccando sul tasto "Compile", presente all'interno di ogni
-				Card si apre 
-				???????????????????????????????????????' khalil;
-		- Utente che ha effettuato il log-in
-			1.	Cerca i questionari;
-			2.	Cliccando sul tasto "Compile", presente in ogni Card, si viene 
-				reindirizzati alla pagina **Compile Survey** dove è possibile 
-				compilare il questionario;
-			3.	Se l'utente è il creatore del questionario viene mostrato
-				anche il tasto "Modify", presente nelle Card, che reindirizza 
-				alla pagina **Survey Editing** dove si può gestire il proprio 
-				questionario;
-			4. L'utente può creare un nuovo questionario cliccando sul bottone
-				"New Survey" per essere reindirizzati alla pagina **Create Survey**;
-			5. L'utente può creare una nuova domanda cliccando sul bottone
-				"New Question" per essere reindirizzati alla pagina **Create Question**.
+    - Utente che non ha effettuato il log-in
+        1.	Cerca i questonari;
+        2.	Cliccando sul tasto "Compile", presente all'interno di ogni
+            Card si apre 
+            ???????????????????????????????????????' khalil;
+    - Utente che ha effettuato il log-in
+        1.	Cerca i questionari;
+        2.	Cliccando sul tasto "Compile", presente in ogni Card, si viene 
+            reindirizzati alla pagina **Compile Survey** dove è possibile 
+            compilare il questionario;
+        3.	Se l'utente è il creatore del questionario viene mostrato
+            anche il tasto "Modify", presente nelle Card, che reindirizza 
+            alla pagina **Survey Editing** dove si può gestire il proprio 
+            questionario;
+        4. L'utente può creare un nuovo questionario cliccando sul bottone
+            "New Survey" per essere reindirizzati alla pagina **Create Survey**;
+        5. L'utente può creare una nuova domanda cliccando sul bottone
+            "New Question" per essere reindirizzati alla pagina **Create Question**.
