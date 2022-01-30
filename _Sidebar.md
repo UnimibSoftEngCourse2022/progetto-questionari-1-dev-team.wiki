@@ -1,8 +1,8 @@
-# [Home]
-# [Configurazione progetto]
+# Home
+# Configurazione progetto
 ### [Requisiti](https://github.com/UnimibSoftEngCourse2022/progetto-questionari-1-dev-team/wiki/Requisiti)
 ### [Configurazione](https://github.com/UnimibSoftEngCourse2022/progetto-questionari-1-dev-team/wiki/Configurazione)
-# [Utilizzo]
+# Utilizzo
 ### [Registrazione](https://github.com/UnimibSoftEngCourse2022/progetto-questionari-1-dev-team/wiki/Registrazione)
 ### [Accesso](https://github.com/UnimibSoftEngCourse2022/progetto-questionari-1-dev-team/wiki/Login)
 ### [Homepage](https://github.com/UnimibSoftEngCourse2022/progetto-questionari-1-dev-team/wiki/Homepage)
