@@ -14,7 +14,7 @@
         immessa dall'utente. Se l'input è lasciato vuoto si ritorna 
         alla visualizzazione dei questionari di default;
     -	**"Get back to compile your survey"**
-        ??????????????????????????????????????????? khalil;
+        Questa funzionalità viene mostrata quando l'utente non ha effettuato l'acceso, quindi si tratta di un guest, e permette di recuperare il questionario compilato tramite il codice univoco a questo associato fornitogli durante il primo tentativo di compilazione;
 -	I risultati della ricerca vengono presentati in pagine con l'approccio 
 	Lazy Loading. Ogni pagina può contenere al massimo otto questionari. 
 	Premendo il link "Next Page", al di sotto degli input text, viene caricata 
