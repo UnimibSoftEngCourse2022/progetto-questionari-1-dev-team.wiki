@@ -8,3 +8,5 @@ Infine, premendo conferma verrà creata la domanda e salvata nel database solo s
 * È stata selezionata una categoria
 * È stata selezionata una tipologia di domanda
 * Se la domanda non è aperta, le risposte/scelte devono essere almeno 2 e nessuna risposta/scelta può essere vuota.
+
+All'avvenuta creazione della domanda, l'utente sarà riportato nella home.
