@@ -8,3 +8,4 @@ per visualizzare le proprie informazioni. Alla fine della navigazione il tasto *
 vi permetterá di *"sloggarvi"* dal sito.
 
 ![Autenticazione Utente](https://github.com/UnimibSoftEngCourse2022/progetto-questionari-1-dev-team/blob/documentation/image/loginUser.png?raw=true)
+![Profilo Utente](https://github.com/UnimibSoftEngCourse2022/progetto-questionari-1-dev-team/blob/documentation/image/Profile.png?raw=true)
