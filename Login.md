@@ -6,3 +6,5 @@ alla Homepage.
 Una volta autenticati potrete cliccare il tasto ***Profile*** posizionato in alto a sinistra
 per visualizzare le proprie informazioni. Alla fine della navigazione il tasto ***Logout***
 vi permetterá di *"sloggarvi"* dal sito.
+
+![Autenticazione Utente](https://github.com/UnimibSoftEngCourse2022/progetto-questionari-1-dev-team/blob/documentation/image/loginUser.png?raw=true)
