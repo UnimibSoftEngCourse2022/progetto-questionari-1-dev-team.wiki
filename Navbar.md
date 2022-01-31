@@ -17,3 +17,4 @@
         per gli utenti non autenticati).
 
 ![navbarImage](https://github.com/UnimibSoftEngCourse2022/progetto-questionari-1-dev-team/blob/documentation/image/navbar.png)
+![navbarImageLogin](https://github.com/UnimibSoftEngCourse2022/progetto-questionari-1-dev-team/blob/documentation/image/navbarLogin.png?raw=true)
