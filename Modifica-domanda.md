@@ -10,3 +10,5 @@ Infine, premendo conferma verrà modificata la domanda e aggiornata nel database
 
 La stessa pagina offre un’ulteriore possibilità: la cancellazione della domanda. L’operazione è facilmente eseguibile premendo sul pulsante “Delete question”. La domanda verrà rimossa dal database e rimossa da tutti i questionari in cui era presente indipendentemente da tutte le operazioni precedenti fatte sulla stessa pagina.
 All'avvenuta rimozione della domanda verrà caricata la homepage.
+
+![Modifica domanda](https://github.com/UnimibSoftEngCourse2022/progetto-questionari-1-dev-team/blob/documentation/image/modifyQuestion.png)
