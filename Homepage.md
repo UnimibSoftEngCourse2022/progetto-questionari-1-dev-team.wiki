@@ -1,5 +1,3 @@
-![Homepage image](https://github.com/UnimibSoftEngCourse2022/progetto-questionari-1-dev-team/blob/documentation/image/Homepage.png)
-
 -	**Accessibilità**: Funzionalità ristrette se l'utente non è autentenicato.
 
 -   Nella pagina **Home** è possibile visualizzare tutti i questionari del
@@ -44,3 +42,5 @@ Premendo il pulsante "Continue as guest" si passerà alla pagina di compilazione
             "New Survey" per essere reindirizzati alla pagina **Create Survey**;
         5. L'utente può creare una nuova domanda cliccando sul bottone
             "New Question" per essere reindirizzati alla pagina **Create Question**.
+
+![Homepage image](https://github.com/UnimibSoftEngCourse2022/progetto-questionari-1-dev-team/blob/documentation/image/Homepage.png)
