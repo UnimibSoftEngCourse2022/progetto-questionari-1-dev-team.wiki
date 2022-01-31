@@ -10,3 +10,5 @@ Infine, premendo conferma verrà creata la domanda e salvata nel database solo s
 * Se la domanda non è aperta, le risposte/scelte devono essere almeno 2 e nessuna risposta/scelta può essere vuota.
 
 All'avvenuta creazione della domanda, l'utente sarà riportato nella home.
+
+![Creazione domanda](https://github.com/UnimibSoftEngCourse2022/progetto-questionari-1-dev-team/blob/documentation/image/addQuestion.png?raw=true)
