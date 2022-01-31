@@ -1,5 +1,3 @@
-![modifySurveyImage](https://github.com/UnimibSoftEngCourse2022/progetto-questionari-1-dev-team/blob/documentation/image/modifySurvey.png)
-
 -	**Accessibilità**: Raggiungibile solo da utenti autenticati e creatori 
 	del questionario stesso.
 
@@ -79,3 +77,5 @@
         su tob-bar. Se l'utente è il creatore della domanda viene mostrato
         il bottone "Edit Question" nel footer del modale. Il bottone porta
         alla pagina **Edit Question**.
+
+![modifySurveyImage](https://github.com/UnimibSoftEngCourse2022/progetto-questionari-1-dev-team/blob/documentation/image/modifySurvey.png)
