@@ -1,3 +1,5 @@
+![modifySurveyImage](https://github.com/UnimibSoftEngCourse2022/progetto-questionari-1-dev-team/blob/documentation/image/modifySurvey.png)
+
 -	**Accessibilità**: Raggiungibile solo da utenti autenticati e creatori 
 	del questionario stesso.
 
