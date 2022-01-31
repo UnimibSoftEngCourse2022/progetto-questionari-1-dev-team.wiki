@@ -1,5 +1,3 @@
-![navbarImage](https://github.com/UnimibSoftEngCourse2022/progetto-questionari-1-dev-team/blob/documentation/image/navbar.png)
-
 -	**Accessibilità**: Funzionalità ristrette se l'utente non è autentenicato.
 
 -	Tramite la barra di navigazione, posta sempre alla sommità dell'applicazione,
@@ -17,3 +15,5 @@
     -	**Signup** - cliccando su "Signup" si raggiunge la pagina
         Signup che permette l'operazione omonima (disponibile solo 
         per gli utenti non autenticati).
+
+![navbarImage](https://github.com/UnimibSoftEngCourse2022/progetto-questionari-1-dev-team/blob/documentation/image/navbar.png)
