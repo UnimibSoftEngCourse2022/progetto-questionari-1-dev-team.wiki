@@ -1,3 +1,5 @@
+![Homepage image](https://github.com/UnimibSoftEngCourse2022/progetto-questionari-1-dev-team/blob/documentation/image/Homepage.png)
+
 -	**Accessibilità**: Funzionalità ristrette se l'utente non è autentenicato.
 
 -   Nella pagina **Home** è possibile visualizzare tutti i questionari del
