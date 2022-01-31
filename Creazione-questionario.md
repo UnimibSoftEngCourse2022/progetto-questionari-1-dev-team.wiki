@@ -1,3 +1,5 @@
+![surveyCreationImage](https://github.com/UnimibSoftEngCourse2022/progetto-questionari-1-dev-team/blob/documentation/image/newSurvey.png)
+
 -	**Accessibilità**: Raggiungibile solo da utenti autenticati.
 
 - 	L'utente può creare un nuovo questionario inserendone il titolo nell'unico text input
