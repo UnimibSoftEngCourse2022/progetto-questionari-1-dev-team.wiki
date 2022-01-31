@@ -10,3 +10,5 @@ richieste (Username, Nome, Cognome, Email e Password). Dopo aver riempito tutti 
 cliccare il tasto ***Submit*** o premere Invio.
 
 *Attenzione: Compilare il form interamente per una corretta registrazione dell'utente.*
+
+![Registrazione Utente](https://github.com/UnimibSoftEngCourse2022/progetto-questionari-1-dev-team/blob/documentation/image/signupUser.png?raw=true)
