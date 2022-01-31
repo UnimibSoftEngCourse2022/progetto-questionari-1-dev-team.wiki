@@ -12,3 +12,5 @@ Alcune osservazioni:
 * Dopo aver confermato la chiusura del questionario, se sono state inserite, modificate o cancellate delle risposte, sarà possibile scaricare un pdf contenete le risposte date.  
 * Quando verrà visualizzata l'ultima domanda, il pulsante "Skip question" verrà nascosto; rimane possibile non rispondere a questa domanda premendo sul pulsante "Close survey".
 * Notare che tornando alla home page, o comunque lasciando la pagina di compilazione del questionario, le risposte inserite verranno perse; per salvarle è necessario premere il pulsante "Close survey".
+
+![Modifica risposte questionario](https://raw.githubusercontent.com/UnimibSoftEngCourse2022/progetto-questionari-1-dev-team/documentation/image/compileSurveyAfterFirstTime.png)
